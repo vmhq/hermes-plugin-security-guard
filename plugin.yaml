@@ -1,0 +1,5 @@
+name: security-guard
+version: "1.0.0"
+description: Blocks destructive terminal commands and accidental secret exposure through Git or network transfers.
+provides_hooks:
+  - pre_tool_call
